@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentflow"
+version = "0.1.0"
+description = "Guardrails for running several coding agents on one codebase at once: a worktree per agent, file ownership checks, and diff coverage gates."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Sebastian Roeder" }]
+
+[project.scripts]
+agentflow = "agentflow.cli:main"
+
+[tool.setuptools]
+packages = ["agentflow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

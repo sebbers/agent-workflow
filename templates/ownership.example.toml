@@ -1,0 +1,14 @@
+# One entry per agent: the paths it may change. Check with `agentflow ownership --base main`.
+
+[agents.checkout-be]
+paths = ["src/checkout/**", "src/subscriptions/**", "test/checkout/**"]
+
+[agents.paypal-be]
+paths = ["src/providers/paypal/**", "test/providers/paypal/**"]
+
+[agents.admin-fe]
+paths = ["web/admin/**"]
+
+[shared]
+# Any agent may touch these, and overlaps here aren't flagged.
+paths = ["CHANGELOG.md", "package-lock.json"]
