@@ -6,6 +6,10 @@ How I run several coding agents on one codebase at the same time without them br
 - **[templates/](templates/):** the builder, reviewer and fixer briefs, and an example ownership file.
 - **`agentflow`:** a dependency-free Python CLI that turns the rules from the case study into checks.
 
+## Why this exists
+
+Built from scratch, based on a problem I've solved at work: shipping California sales tax at Digital Anarchy across three payment processors with about 46 coding agents in one day, without them breaking each other's work. The rules come from that build. agentflow was built afterwards to turn its lessons into checks: file ownership as a check instead of a request in a brief, coverage on changed lines instead of total coverage, and a hard time limit on every test run. agentflow was written by coding agents, and no company code is included.
+
 ## The rules
 
 1. **The foundation goes first, alone.** Parallel agents building on code that's still changing waste the day.

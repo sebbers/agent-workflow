@@ -2,7 +2,7 @@
 
 A California law change meant the commerce platform I run had to start charging sales tax to California customers on January 1, 2027. The change touched checkout across three payment processors (Stripe, PayPal, Braintree), subscription renewals, refunds, receipts and PDFs, the admin tools, and a report for filing tax returns. It was planned as 27 tickets, 99 story points.
 
-I built about 20 of those tickets on one day, November 5, by running coding agents in parallel, then QA'd them by hand the same afternoon. This is how that day was set up, what the guardrails caught, and what I'd change. No company code is included. The tools in this repo are generalized versions of what I used.
+I built about 20 of those tickets on one day, November 5, by running coding agents in parallel, then QA'd them by hand the same afternoon. This is how that day was set up, what the guardrails caught, and what I'd change. No company code is included. The tools in this repo were built afterwards, from the lessons that day taught.
 
 **Where it stands:** merged and through QA in our test environment by November 11. Production launch is tied to the law's effective date, behind a feature flag that keeps tax off until it's set.
 
